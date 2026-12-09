@@ -1,6 +1,3 @@
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=PCZ-G0D&show_icons=true&theme=dark)
-
-
 <p align="center">
   <img width="49%" src="https://github-stats-alpha.vercel.app/api?username=PCZ-G0D&cc=1f1b24&tc=f39c12&ic=c0392b&bc=ecf0f1&locale=cn"  />
   <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=PCZ-G0D&theme=radical"  />
