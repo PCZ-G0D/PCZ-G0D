@@ -6,5 +6,7 @@
 
 ## Hi Im PCZ
 
+- 👯 I’m looking to collaborate on **AI Research**.
 - 🌱 I’m currently learning AI/LLM
+- 📝 I regularly write articles on [Omnibus](https://blog.invalid-team.com/)
 - 📫 How to reach me: pcz@invalid-team.com
